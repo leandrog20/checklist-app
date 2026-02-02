@@ -74,3 +74,9 @@ Clone o repositório:
 ```bash
   a
    ```
+
+5. Caso queira rodar no navegador, pressione:
+
+  ```bash
+   w
+   ```
