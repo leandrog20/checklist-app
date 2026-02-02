@@ -1,50 +1,76 @@
-# Welcome to your Expo app 👋
+# Projeto de Extensão – Aplicativo Checklist de Tarefas
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Curso
 
-## Get started
+Ciência da Computação – EAD
+Universidade Estácio de Sá
 
-1. Install dependencies
+## Aluno
 
-   ```bash
-   npm install
+Leandro Gomes da Silva
+
+## Descrição do Projeto
+
+Este repositório apresenta o desenvolvimento de um aplicativo mobile simples, criado como parte do Projeto de Extensão, com base nos conteúdos estudados na disciplina Programação para Dispositivos Móveis em Android.
+
+O aplicativo foi desenvolvido utilizando React Native, a onde tem o foco em oferecer uma solução prática para ajudar pessoas da vizinhança na organização de suas tarefas diárias, de forma simples, intuitiva e funcional, mesmo sem acesso à internet.
+
+## Contexto Extensionista
+
+A proposta do aplicativo surgiu a partir de conversas e encontros com moradores do bairro, onde eu pude identificar dificuldades no uso de aplicativos já existentes, principalmente devido à complexidade das interfaces e à dependência de conexão com a internet.
+
+Diante disso, desenvolvi um protótipo funcional de checklist, priorizando simplicidade, usabilidade e funcionamento offline.
+
+## Funcionalidades Implementadas
+
+ - Adicionar novas tarefas
+
+ - Editar tarefas existentes
+
+ - Remover tarefas
+
+ - Armazenamento local dos dados (uso offline)
+
+ - Interface simples e responsiva
+
+## Tecnologias Utilizadas
+
+ - React Native
+
+ - Expo
+
+ - JavaScript
+
+ - AsyncStorage
+
+## Como Executar o Projeto usando o terminal (cmd)
+
+Clone o repositório:
+
+ ```bash
+  git clone https://github.com/leandrog20/checklist-app.git
    ```
 
-2. Start the app
+1. Acesse a pasta do projeto:
 
-   ```bash
-   npx expo start
+ ```bash
+  cd checklist-app
    ```
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+2. Instale as dependências:
 
 ```bash
-npm run reset-project
-```
+  npm install
+   ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+3. Execute o projeto:
 
-## Learn more
+```bash
+  npm start
+   ```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Com o emulador Android aberto, pressione:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+  a
+   ```
